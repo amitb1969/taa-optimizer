@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15 16:56",
+  "updated": "2026-12-16 10:15",
   "lookback_days": 17,
   "tickers": [
     "SPY",
@@ -87,7 +87,7 @@
     "FEZ-ECH": 0.7151,
     "FEZ-EIS": 0.5356,
     "FEZ-EPU": 0.6938,
-    "FEZ-SHY": 0.2988,
+    "FEZ-SHY": 0.2987,
     "FEZ-GLD": 0.4773,
     "FEZ-USO": -0.4544,
     "FEZ-COPX": 0.7026,
@@ -98,7 +98,7 @@
     "EWP-ECH": 0.6918,
     "EWP-EIS": 0.4621,
     "EWP-EPU": 0.6358,
-    "EWP-SHY": 0.2509,
+    "EWP-SHY": 0.2508,
     "EWP-GLD": 0.441,
     "EWP-USO": -0.4063,
     "EWP-COPX": 0.6026,
@@ -161,71 +161,71 @@
   "stats": {
     "SPY": {
       "vol": 15.2,
-      "px": 697.43
+      "px": NaN
     },
     "XLI": {
       "vol": 19.2,
-      "px": 162.15
+      "px": NaN
     },
     "SMH": {
       "vol": 47.6,
-      "px": 414.88
+      "px": NaN
     },
     "EWJ": {
       "vol": 22.6,
-      "px": 86.36
+      "px": NaN
     },
     "FEZ": {
       "vol": 19.4,
-      "px": 61.69
+      "px": NaN
     },
     "EWP": {
       "vol": 20.2,
-      "px": 55.03
+      "px": NaN
     },
     "EWI": {
       "vol": 20.1,
-      "px": 54.25
+      "px": NaN
     },
     "GREK": {
       "vol": 26.4,
-      "px": 71.62
+      "px": NaN
     },
     "EPOL": {
       "vol": 24.2,
-      "px": 39.49
+      "px": NaN
     },
     "EZA": {
       "vol": 33.6,
-      "px": 58.94
+      "px": NaN
     },
     "ECH": {
       "vol": 26.1,
-      "px": 34.84
+      "px": NaN
     },
     "EIS": {
       "vol": 25.8,
-      "px": 111.63
+      "px": NaN
     },
     "EPU": {
       "vol": 33.1,
-      "px": 73.24
+      "px": NaN
     },
     "SHY": {
       "vol": 1.5,
-      "px": 81.45
+      "px": NaN
     },
     "GLD": {
       "vol": 29.4,
-      "px": 335.36
+      "px": NaN
     },
     "USO": {
       "vol": 50.2,
-      "px": 129.57
+      "px": NaN
     },
     "COPX": {
       "vol": 49.3,
-      "px": 58.6
+      "px": NaN
     }
   },
   "metadata": {
